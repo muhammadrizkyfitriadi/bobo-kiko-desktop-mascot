@@ -1,4 +1,6 @@
-# 🐼 Desktop Mascot — Bobo & Kiko
+<p align="center">
+  <img src="docs/banner.svg" alt="Desktop Mascot — Bobo &amp; Kiko" width="100%">
+</p>
 
 Dua maskot panda pixel-art orisinal yang hidup di desktop Windows-mu: berjalan, tidur, mengejar kursor, saling berinteraksi, dan bisa **diajak ngobrol** (OpenAI / Google Gemini). Dibuat dengan Python + PySide6.
 
@@ -14,7 +16,7 @@ Dua maskot panda pixel-art orisinal yang hidup di desktop Windows-mu: berjalan, 
 | Sifat | santai, pelan, sering tidur dan makan | hiperaktif, cepat, suka terbang dan main |
 | Aksi khas | berguling seperti bola | salto di udara |
 
-## ✨ Fitur
+<p align="center"><img src="docs/sec_01.svg" alt="Fitur" width="100%"></p>
 
 - **Hidup di layar** – jalan, lari, lompat, tidur, makan bambu, terbang; bereaksi pada kursor; Bobo & Kiko saling menyapa, kejar-kejaran, dan main bareng. Pilihan gerak: melayang di layar atau hanya berjalan di bawah.
 - **Perasaan & ngambek** – suasana hati, kedekatan, dan aksesori yang bisa dipakai.
@@ -49,7 +51,7 @@ Ganti lewat **Pengaturan → 🎨 Tampilan** atau chat: `tema neon`, `tema kerta
 | **Neon (menu kanan)** | **Terminal (menu ringkas)** |
 | ![Tema Neon](docs/screenshots/tema-neon.png) | ![Tema Terminal](docs/screenshots/tema-terminal.png) |
 
-## 🚀 Instal (Windows)
+<p align="center"><img src="docs/sec_02.svg" alt="Instal (Windows)" width="100%"></p>
 
 1. Pasang **Python 3.10+** dari [python.org](https://www.python.org/) (centang *Add Python to PATH*).
 2. Unduh/clone repo ini, lalu klik dua kali **`run.bat`** — pertama kali ia memasang kebutuhan dasar otomatis.
@@ -75,7 +77,7 @@ Klik ikon 🔑 di jendela chat (atau Pengaturan → Chat) dan tempel API key **O
 | Posisi lagu akurat | `winsdk` |
 | Tanya berkas PDF (mode asisten) | `pypdf` |
 
-## 💬 Contoh perintah chat
+<p align="center"><img src="docs/sec_03.svg" alt="Contoh perintah chat" width="100%"></p>
 
 ```
 lari            kejar Kiko            lompat dong
@@ -86,7 +88,7 @@ catat beli susu                       buka youtube
 apa saja yang bisa diatur lewat chat? → daftar lengkap perintah
 ```
 
-## 🔒 Privasi & keamanan
+<p align="center"><img src="docs/sec_04.svg" alt="Privasi & keamanan" width="100%"></p>
 
 - Fitur yang menyentuh data pribadi **mati secara bawaan dan butuh persetujuan**: pengamat layar, pengenalan suara, mode asisten, mode mengacau.
 - Layar dan isi berkas hanya dikirim ke penyedia API **saat kamu memintanya**; audio tidak pernah disimpan.
@@ -94,7 +96,7 @@ apa saja yang bisa diatur lewat chat? → daftar lengkap perintah
 - Membuka aplikasi/situs hanya dari daftar aman atau alamat http/https wajar, dengan konfirmasi.
 - `chat_settings.json` (API key) dan data pribadi lain sudah ada di `.gitignore`. **Jangan pernah mengunggahnya.**
 
-## 🗂️ Struktur singkat
+<p align="center"><img src="docs/sec_05.svg" alt="Struktur singkat" width="100%"></p>
 
 ```
 main.py                 maskot (state machine) dan menu
@@ -110,12 +112,16 @@ docs/CATATAN_VERSI.md   catatan lengkap per versi
 
 Logika murni (tanpa Qt) dipisah dari UI sehingga mudah diuji. Menambah karakter: salin `characters/bobo` ke `characters/nama_baru`, ganti sprite dan `config.json`.
 
-## 📦 Membuat .exe
+<p align="center"><img src="docs/sec_06.svg" alt="Membuat .exe" width="100%"></p>
 
 Jalankan `build_exe.bat` di Windows. Hasil di `dist/`: `Mascot.exe` + folder `characters/`.
 
-## 📄 Lisensi
+<p align="center"><img src="docs/sec_07.svg" alt="Lisensi" width="100%"></p>
 
 [MIT](LICENSE) © 2026 elmarleci. Sprite Bobo & Kiko dibuat orisinal untuk proyek ini (`tools/make_sprites.py`).
 
 Dokumentasi rinci tiap fitur dan riwayat versi: [docs/CATATAN_VERSI.md](docs/CATATAN_VERSI.md).
+
+<p align="center">
+  <img src="docs/footer.svg" alt="Bobo dan Kiko" width="100%">
+</p>
