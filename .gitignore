@@ -1,0 +1,27 @@
+# data pribadi / rahasia
+chat_settings.json
+app_settings.json
+ui_state.json
+widgets_state.json
+life_state.json
+chaos_state.json
+memory.json
+camera_settings.json
+error.log
+# unduhan & cache
+models/
+lyrics_cache/
+manual_lyrics/
+__pycache__/
+*.pyc
+# build
+build/
+dist/
+*.spec
+.venv/
+
+# editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

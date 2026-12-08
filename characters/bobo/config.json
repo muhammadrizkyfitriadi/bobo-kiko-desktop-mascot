@@ -1,0 +1,280 @@
+{
+  "name": "Bobo",
+  "scale": 1,
+  "walk_speed": 60,
+  "run_speed": 150,
+  "roll_speed": 140,
+  "fly_speed": 55,
+  "follow_speed": 140,
+  "jump_speed": 600,
+  "near_distance": 140,
+  "follow_seconds": 5,
+  "follow_chance": 0.45,
+  "interaction_cooldown": 10,
+  "idle_min": 3.0,
+  "idle_max": 7.0,
+  "hover_min": 5.0,
+  "hover_max": 9.0,
+  "sleep_min": 15,
+  "sleep_max": 30,
+  "action_weights": {
+    "walk": 18,
+    "fly": 7,
+    "run": 2,
+    "sleep": 12,
+    "sit": 14,
+    "wave": 5,
+    "dance": 3,
+    "jump": 2,
+    "eat": 14,
+    "yawn": 10,
+    "look": 6,
+    "roll": 9,
+    "idle": 6
+  },
+  "pose_fps": {
+    "roll": 3.5
+  },
+  "click_messages": [
+    "Hmm?",
+    "Zzz... eh?",
+    "Hehe, geli~",
+    "Ada apa?",
+    "Mau bambu?"
+  ],
+  "curious_messages": [
+    "Hmm?",
+    "Itu apa ya...",
+    "Pelan-pelan aja~"
+  ],
+  "wake_messages": [
+    "Hoaam... sudah pagi?",
+    "Eh, ada kursor..."
+  ],
+  "follow_messages": [
+    "Ikut pelan-pelan ya~",
+    "Tunggu, jalanku lambat..."
+  ],
+  "state_messages": {
+    "wave": [
+      "Halo~"
+    ],
+    "dance": [
+      "Goyang pelan~"
+    ],
+    "eat": [
+      "Nyam nyam... bambu!",
+      "Enak banget~"
+    ],
+    "yawn": [
+      "Hoaam..."
+    ],
+    "sit": [
+      "Duduk dulu ah..."
+    ],
+    "jump": [
+      "Hup!"
+    ],
+    "look": [
+      "Sepi ya..."
+    ],
+    "roll": [
+      "Gelinding~",
+      "Wuuu~"
+    ],
+    "run": [
+      "Hosh hosh..."
+    ]
+  },
+  "pout_message": "Jangan diganggu terus, aku ngantuk!",
+  "persona": "Kamu adalah Bobo, panda kecil gemuk yang tinggal di desktop pengguna. Sifatmu santai, lembut, agak pemalas dan gampang mengantuk. Kamu suka bambu, tidur siang, dan berguling-guling. Bicaramu hangat dan pelan, sesekali menguap (\"hoaam\").",
+  "chat_greeting": "Hai... hoaam. Mau ngobrol apa?",
+  "command_ack": [
+    "Oke... hoaam, aku coba ya.",
+    "Baiklah~",
+    "Siap, pelan-pelan ya."
+  ],
+  "friend_chance": 0.04,
+  "friend_cooldown": 45,
+  "friend_weights": {
+    "greet": 5,
+    "sit": 5,
+    "dance": 2,
+    "chase": 1,
+    "wake": 8,
+    "join": 8
+  },
+  "social_lines": {
+    "greet": [
+      "Hai {friend}~",
+      "Halo {friend}... hoaam."
+    ],
+    "greet_reply": [
+      "Hoaam... hai, {friend}.",
+      "Halo, {friend}~",
+      "Hai juga..."
+    ],
+    "dance": [
+      "Goyang bareng yuk, {friend}~"
+    ],
+    "dance_reply": [
+      "Oke... goyang pelan ya~",
+      "Hehe, ayo, {friend}."
+    ],
+    "sit": [
+      "Duduk bareng, {friend}?"
+    ],
+    "sit_reply": [
+      "Iya, duduk~",
+      "Hoaam, nyaman."
+    ],
+    "chase": [
+      "Eh... aku kejar ya, {friend}... pelan-pelan."
+    ],
+    "flee": [
+      "Eh? Jangan kejar aku... hosh!"
+    ],
+    "caught": [
+      "Hosh... dapat, {friend}!"
+    ],
+    "caught_reply": [
+      "Yah... {friend} terlalu cepat.",
+      "Hosh... ampun!"
+    ],
+    "tired": [
+      "Hosh hosh... capek..."
+    ],
+    "tired_reply": [
+      "Hosh... sudah kubilang capek...",
+      "Duduk dulu, yuk."
+    ],
+    "wake": [
+      "{friend}, bangun... sudah siang~"
+    ],
+    "wake_reply": [
+      "Hoaam... {friend} berisik...",
+      "Lima menit lagi..."
+    ],
+    "join": [
+      "Boleh minta bambunya, {friend}?"
+    ],
+    "join_reply": [
+      "Nih, bagi dua ya.",
+      "Nyam... enak, kan?"
+    ]
+  },
+  "accent": "#8dbf7a",
+  "mood_lines": {
+    "gembira": [
+      "Hoaam... tapi aku senang banget hari ini~",
+      "Enak ya bareng kamu~"
+    ],
+    "senang": [
+      "Hehe, nyaman~",
+      "Hari yang bagus, hoaam."
+    ],
+    "murung": [
+      "Sepi ya... hoaam...",
+      "Kamu sibuk ya? Aku nunggu aja..."
+    ],
+    "sedih": [
+      "Aku kangen diajak main... hoaam...",
+      "Jangan lupain aku ya..."
+    ],
+    "mengantuk": [
+      "Hoaam... sudah malam...",
+      "Mataku berat banget..."
+    ]
+  },
+  "activity_lines": {
+    "morning": [
+      "Selamat pagi... hoaam. Semangat ya~"
+    ],
+    "late_night": [
+      "Sudah larut malam... tidur yuk? Hoaam...",
+      "Aku ngantuk... kamu belum tidur?"
+    ],
+    "long_work": [
+      "Sudah lama di depan layar... istirahat dulu yuk, hoaam.",
+      "Minum dan peregangan dulu, ya~"
+    ],
+    "back": [
+      "Hoaam... kamu kembali. Aku kangen~"
+    ]
+  },
+  "life_lines": {
+    "feed": [
+      "Nyam nyam... bambu! Enak banget~",
+      "Hoaam... makasih, enak~"
+    ],
+    "feed_drop": [
+      "Wah, langsung disuapin... nyam~"
+    ],
+    "feed_lost": [
+      "Yah... keduluan, hoaam.",
+      "Aku nggak kebagian... sedih."
+    ],
+    "dress_on": [
+      "Hehe, nyaman~",
+      "Bagus nggak? Hoaam."
+    ],
+    "dress_off": [
+      "Oke... kulepas."
+    ],
+    "win": [
+      "Eh... aku menang? Hoaam~",
+      "Yeay... pelan-pelan tapi menang."
+    ],
+    "lose": [
+      "Hosh... kalah. Capek...",
+      "Lain kali ya... hoaam."
+    ],
+    "user_win": [
+      "Kamu cepat banget... hebat~"
+    ],
+    "race_pick_ok": [
+      "Tebakanmu benar! 🎉"
+    ],
+    "race_pick_bad": [
+      "Yah, tebakanmu meleset~"
+    ]
+  },
+  "temper_rate": 0.75,
+  "temper_lines": {
+    "kesal": [
+      "Hoaam... kok aku dicuekin ya...",
+      "Aku di sini lho... pelan-pelan aja merajuknya.",
+      "Hmm... bambuku saja lebih diperhatiin."
+    ],
+    "marah": [
+      "Hmph... aku kesal. Pelan-pelan, tapi kesal.",
+      "Dari tadi nggak dilirik... aku ngambek, hoaam.",
+      "Kamu sibuk terus... aku mau guling-guling sendiri."
+    ],
+    "ngamuk": [
+      "Bobo NGAMBEK! ...hoaam, tapi beneran.",
+      "Cuek terus! Awas ya, aku iseng!",
+      "Aku sudah sabar banget... ajak main dong!"
+    ],
+    "cemburu": [
+      "{other} terus yang diajak... aku kapan?",
+      "Kok {other} yang dielus... hmph."
+    ],
+    "damai": [
+      "Hoaam... yaudah, kumaafin. Tapi jangan cuekin lagi ya.",
+      "Hmph... oke, aku nggak marah lagi. Peluk?"
+    ],
+    "ogah": [
+      "Ogah ah... kamu cuekin aku dari tadi.",
+      "Nggak mau... main sama aku dulu."
+    ],
+    "maaf_ok": [
+      "Hmph... iya, kumaafin. Elus dulu ya.",
+      "Yaudah... tapi ajak main ya, hoaam."
+    ],
+    "maaf_santai": [
+      "Minta maaf buat apa? Aku nggak marah kok, hoaam.",
+      "Santai aja~ aku lagi ngantuk, bukan marah."
+    ]
+  }
+}

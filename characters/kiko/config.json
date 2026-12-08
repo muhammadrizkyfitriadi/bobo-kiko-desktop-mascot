@@ -1,0 +1,285 @@
+{
+  "name": "Kiko",
+  "scale": 1,
+  "walk_speed": 115,
+  "run_speed": 280,
+  "roll_speed": 150,
+  "fly_speed": 95,
+  "follow_speed": 230,
+  "jump_speed": 760,
+  "near_distance": 190,
+  "follow_seconds": 8,
+  "follow_chance": 0.85,
+  "interaction_cooldown": 5,
+  "idle_min": 1.0,
+  "idle_max": 2.8,
+  "hover_min": 3.0,
+  "hover_max": 6.0,
+  "sleep_min": 8,
+  "sleep_max": 14,
+  "action_weights": {
+    "walk": 13,
+    "fly": 14,
+    "run": 16,
+    "sleep": 2,
+    "sit": 3,
+    "wave": 7,
+    "dance": 12,
+    "jump": 11,
+    "eat": 4,
+    "yawn": 2,
+    "look": 6,
+    "flip": 13,
+    "idle": 2
+  },
+  "pose_fps": {
+    "flip": 6
+  },
+  "click_messages": [
+    "Yeay!",
+    "Main yuk!",
+    "Kejar aku!",
+    "Hihi!",
+    "Lagi, lagi!"
+  ],
+  "curious_messages": [
+    "Ooh! Kursor!",
+    "Mau main?",
+    "Aku datang!"
+  ],
+  "wake_messages": [
+    "Aku bangun! Ayo main!",
+    "Eh ada kursor!"
+  ],
+  "follow_messages": [
+    "Kejaaar!",
+    "Tunggu akuu!",
+    "Ayo balapan!"
+  ],
+  "state_messages": {
+    "wave": [
+      "Hai hai hai!"
+    ],
+    "dance": [
+      "Ayo goyang!",
+      "Yeay~"
+    ],
+    "eat": [
+      "Cemilan!"
+    ],
+    "yawn": [
+      "Hoaam... eh, belum capek!"
+    ],
+    "sit": [
+      "Sebentar aja ya!"
+    ],
+    "jump": [
+      "Hup!",
+      "Yosh!"
+    ],
+    "look": [
+      "Ada apa di sana?"
+    ],
+    "flip": [
+      "Salto!",
+      "Lihat ini!",
+      "Wiii!"
+    ],
+    "run": [
+      "Wuuuss!",
+      "Ngebut!"
+    ]
+  },
+  "pout_message": "Hei! Jangan colek terus!",
+  "persona": "Kamu adalah Kiko, panda ramping yang hiperaktif dan ceria, memakai pita merah muda di telinga kiri. Kamu suka berlari, melompat, salto, dan mengajak main. Bicaramu penuh semangat, sering pakai tanda seru dan ajakan bermain, tapi tetap sopan.",
+  "chat_greeting": "Hai hai! Ayo ngobrol, ayo main!",
+  "command_ack": [
+    "Siap! Lihat aku!",
+    "Yosh! Gas!",
+    "Oke oke oke!"
+  ],
+  "friend_chance": 0.12,
+  "friend_cooldown": 25,
+  "friend_weights": {
+    "greet": 5,
+    "sit": 2,
+    "dance": 6,
+    "chase": 8,
+    "wake": 10,
+    "join": 6
+  },
+  "social_lines": {
+    "greet": [
+      "Haii {friend}!",
+      "{friend}! Halo halo!"
+    ],
+    "greet_reply": [
+      "Halo juga, {friend}!",
+      "Hai hai! Ayo main!",
+      "Eh, hai!"
+    ],
+    "dance": [
+      "Ayo menari bareng, {friend}!"
+    ],
+    "dance_reply": [
+      "Yeay, ayo!",
+      "Oke, goyang!"
+    ],
+    "sit": [
+      "Duduk dulu bareng ya, {friend}!"
+    ],
+    "sit_reply": [
+      "Oke, sebentar aja ya!",
+      "Hehe, duduk~"
+    ],
+    "chase": [
+      "Kejar {friend}! Satu, dua, tiga!"
+    ],
+    "flee": [
+      "Eh?! Jangan kejar aku!",
+      "Aaa, jangan cepat-cepat!"
+    ],
+    "caught": [
+      "Kena! {friend} kena!"
+    ],
+    "caught_reply": [
+      "Yah, ketangkep!",
+      "Hehe, kamu hebat, {friend}!"
+    ],
+    "tired": [
+      "Hah hah... capek juga ya!"
+    ],
+    "tired_reply": [
+      "Hihi, kamu lambat!",
+      "Istirahat dulu ya!"
+    ],
+    "wake": [
+      "{friend}! Bangun bangun bangun!"
+    ],
+    "wake_reply": [
+      "Aku bangun! Ayo main!",
+      "Iya iya, aku bangun!"
+    ],
+    "join": [
+      "Aku mau bambunya juga, {friend}!"
+    ],
+    "join_reply": [
+      "Nih, bagi dua!",
+      "Cemilan bareng!"
+    ]
+  },
+  "accent": "#ff8fb3",
+  "mood_lines": {
+    "gembira": [
+      "Seru banget hari ini! Main lagi yuk!",
+      "Yeay yeay! Aku senang banget!"
+    ],
+    "senang": [
+      "Hehe, asyik!",
+      "Ayo main lagi, ayo!"
+    ],
+    "murung": [
+      "Kok sepi... ayo main dong!",
+      "Aku bosan... main yuk?"
+    ],
+    "sedih": [
+      "Aku kangen main sama kamu...",
+      "Jangan cuekin aku terus dong..."
+    ],
+    "mengantuk": [
+      "Hoaam... eh, aku belum capek! ...sedikit capek.",
+      "Sudah malam ya?"
+    ]
+  },
+  "activity_lines": {
+    "morning": [
+      "Selamat pagi! Ayo semangat hari ini!"
+    ],
+    "late_night": [
+      "Hei, sudah larut! Tidur yuk, besok main lagi!",
+      "Kamu nggak ngantuk? Aku hampir!"
+    ],
+    "long_work": [
+      "Istirahat dulu dong! Regangin badan, ayo!",
+      "Sudah lama banget di depan layar! Main sebentar yuk!"
+    ],
+    "back": [
+      "Kamu kembali! Yeay! Kangen!"
+    ]
+  },
+  "life_lines": {
+    "feed": [
+      "Bambu! Yeay! Makasih!",
+      "Nyam! Enak banget!"
+    ],
+    "feed_drop": [
+      "Hap! Langsung kena!"
+    ],
+    "feed_lost": [
+      "Yaaah, keduluan!",
+      "Aku mau juga!"
+    ],
+    "dress_on": [
+      "Keren kan?! Hehe!",
+      "Wah, aku jadi bergaya!"
+    ],
+    "dress_off": [
+      "Oke, kulepas!"
+    ],
+    "win": [
+      "Aku menang! Yeay!",
+      "Juara! Siapa dulu, Kiko!"
+    ],
+    "lose": [
+      "Yaaah kalah! Ayo ulang!",
+      "Curang, tadi aku kepleset!"
+    ],
+    "user_win": [
+      "Kamu cepat banget! Hebat!"
+    ],
+    "race_pick_ok": [
+      "Tebakanmu benar! 🎉"
+    ],
+    "race_pick_bad": [
+      "Yah, tebakanmu meleset!"
+    ]
+  },
+  "temper_rate": 1.3,
+  "temper_lines": {
+    "kesal": [
+      "Heh! Kok nggak main sama aku?",
+      "Aku bosan bosan bosan!",
+      "Lirik aku dong, sebentar saja!"
+    ],
+    "marah": [
+      "Hmph!! Dari tadi cuek terus!",
+      "Aku kesal banget, tahu!!",
+      "Kamu lebih suka layarmu daripada aku?!"
+    ],
+    "ngamuk": [
+      "AKU NGAMBEEEK!!",
+      "CUEK TERUS!! Awas aku iseng sekarang!",
+      "MAIN SAMA AKU SEKARANG!!"
+    ],
+    "cemburu": [
+      "Kok {other} terus yang diajak?!",
+      "{other} terus! Aku kapan?!"
+    ],
+    "damai": [
+      "Hmph... oke deh, kumaafin! Tapi main yuk sekarang!",
+      "Iya iya, aku nggak marah lagi! Ayo main!"
+    ],
+    "ogah": [
+      "Ogah! Kamu cuekin aku dari tadi!",
+      "Nggak mau! Main dulu sama aku!"
+    ],
+    "maaf_ok": [
+      "Hmph... iya, kumaafin! Tapi ajak main ya!",
+      "Oke oke! Tapi jangan diulang!"
+    ],
+    "maaf_santai": [
+      "Minta maaf buat apa? Aku nggak marah kok!",
+      "Hehe, aku baik-baik aja! Ayo main!"
+    ]
+  }
+}

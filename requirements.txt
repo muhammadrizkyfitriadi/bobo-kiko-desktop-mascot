@@ -1,0 +1,14 @@
+PySide6>=6.5
+Pillow>=10.0
+
+# Opsional (Windows): tombol 'Lewati iklan' YouTube di widget Pengendali Media; juga dipakai lirik dari subtitle YouTube
+uiautomation; sys_platform == "win32"
+
+# Opsional (Windows): info lagu akurat dari semua pemutar untuk widget Pengendali Media & lirik
+# winsdk
+
+# Opsional — biasanya dipasang lewat tombol di Pengaturan:
+#   Kamera:            opencv-python, mediapipe, pyvirtualcam
+#   Lirik dari suara:  soundcard, faster-whisper
+#   Lirik YouTube:     youtube-transcript-api
+#   Berkas PDF (asisten): pypdf
