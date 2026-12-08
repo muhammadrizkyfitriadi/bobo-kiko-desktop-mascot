@@ -10,11 +10,15 @@ Dua maskot panda pixel-art orisinal yang hidup di desktop Windows-mu: berjalan, 
   <img src="docs/screenshots/maskot-berdua.png" alt="Bobo dan Kiko di desktop" height="150">
 </p>
 
+<p align="center"><img src="docs/divider.svg" alt="" width="100%"></p>
+
 | | **Bobo** | **Kiko** |
 |---|---|---|
 | Bentuk | panda bulat | panda ramping + pita merah muda |
 | Sifat | santai, pelan, sering tidur dan makan | hiperaktif, cepat, suka terbang dan main |
 | Aksi khas | berguling seperti bola | salto di udara |
+
+<p align="center"><img src="docs/divider.svg" alt="" width="100%"></p>
 
 <p align="center"><img src="docs/sec_01.svg" alt="Fitur" width="100%"></p>
 
@@ -30,6 +34,8 @@ Dua maskot panda pixel-art orisinal yang hidup di desktop Windows-mu: berjalan, 
 
 ### Tema
 
+<p align="center"><img src="docs/divider.svg" alt="" width="100%"></p>
+
 | Tema | Suasana | Menu Pengaturan |
 |---|---|---|
 | 🌸 Kawaii | ramai, bulat, pastel | daftar lebar di kiri |
@@ -43,13 +49,19 @@ Dua maskot panda pixel-art orisinal yang hidup di desktop Windows-mu: berjalan, 
 | 🖥️ Terminal | hitam & hijau fosfor | daftar ringkas |
 | 🌲 Hutan | lumut & kayu | di sisi kanan |
 
+<p align="center"><img src="docs/divider.svg" alt="" width="100%"></p>
+
 Ganti lewat **Pengaturan → 🎨 Tampilan** atau chat: `tema neon`, `tema kertas`, `ganti tema`.
+
+<p align="center"><img src="docs/divider.svg" alt="" width="100%"></p>
 
 | Kawaii (menu kiri) | Kaca (menu ikon) |
 |---|---|
 | ![Tema Kawaii](docs/screenshots/tema-kawaii.png) | ![Tema Kaca](docs/screenshots/tema-kaca.png) |
 | **Neon (menu kanan)** | **Terminal (menu ringkas)** |
 | ![Tema Neon](docs/screenshots/tema-neon.png) | ![Tema Terminal](docs/screenshots/tema-terminal.png) |
+
+<p align="center"><img src="docs/divider.svg" alt="" width="100%"></p>
 
 <p align="center"><img src="docs/sec_02.svg" alt="Instal (Windows)" width="100%"></p>
 
@@ -69,6 +81,8 @@ Bila maskot tidak muncul, lihat `error.log` di folder program.
 Klik ikon 🔑 di jendela chat (atau Pengaturan → Chat) dan tempel API key **OpenAI** (`sk-…`) atau **Google Gemini** (`AIza…`); jenisnya dikenali otomatis. Kunci disimpan lokal di `chat_settings.json` (tidak ikut git). Contoh isinya: `chat_settings.example.json`.
 
 ### Paket opsional (dipasang lewat tombol di Pengaturan)
+<p align="center"><img src="docs/divider.svg" alt="" width="100%"></p>
+
 | Fitur | Paket |
 |---|---|
 | Kamera & stiker gestur | `opencv-python`, `mediapipe`, `pyvirtualcam` |
@@ -76,6 +90,8 @@ Klik ikon 🔑 di jendela chat (atau Pengaturan → Chat) dan tempel API key **O
 | Lirik dari subtitle YouTube | `youtube-transcript-api`, `uiautomation` |
 | Posisi lagu akurat | `winsdk` |
 | Tanya berkas PDF (mode asisten) | `pypdf` |
+
+<p align="center"><img src="docs/divider.svg" alt="" width="100%"></p>
 
 <p align="center"><img src="docs/sec_03.svg" alt="Contoh perintah chat" width="100%"></p>
 
